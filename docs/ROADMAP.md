@@ -1,6 +1,12 @@
 # Roadmap
 
-Project Version: 1.1.0-dev.20
+Project Version: 1.1.0-dev.21
+
+Dev.21 source correction: avoid our duplicate map-sprite claims when another
+building catalog uses the same art. Validate startup with full Neat Building
+and UI Only, both registration orders, icons, existing fence reload and dedicated
+synchronization. The incomplete former client prevents the historical complete
+suite from passing here. See SPRITE_REGISTRATION_COMPATIBILITY.md.
 
 See FAMILY_SELECTORS.md for the current family-selector design, native authority,
 recipe preservation, configuration decision and runtime gates. The overlay is

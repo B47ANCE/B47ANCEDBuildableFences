@@ -1,6 +1,12 @@
 # B47ANCE'd Fences & Gates
 
-Project Version: 1.1.0-dev.20
+Project Version: 1.1.0-dev.21
+
+Dev.21 addresses duplicate sprite registration with overlapping building
+catalogs by making our definitions construction-only. All 47 recipes, costs and
+placement faces remain. Neat Building UI Only is a reported workaround for the
+published version; full mixed-mod and existing-save acceptance still needs PZ
+testing. See [registration compatibility](docs/SPRITE_REGISTRATION_COMPATIBILITY.md).
 
 Standalone Build 42 mod, technical ID B47ANCEDBuildableFences, Workshop ID
 3817174798. Editable source is `src/B47ANCEDBuildableFences/42`.

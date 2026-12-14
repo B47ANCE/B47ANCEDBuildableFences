@@ -1,6 +1,13 @@
 # Fence and gate catalog
 
-Project Version: 1.1.0-dev.20
+Project Version: 1.1.0-dev.21
+
+Dev.21 retains this catalog/recipe data while withdrawing our automatic map-tile
+ownership claims; see SPRITE_REGISTRATION_COMPATIBILITY.md. The recorded vanilla
+recipe/asset audit remains tied to historical client build 25485521. It was not
+refreshed against the newer installed dedicated package. The original client
+files are incomplete now, so its full audit command is BLOCKED, not current proof.
+
 
 Scope: intact fence sections, their paid corners/posts and gates without vanilla
 recipes. This is a PATCH correction to the unpublished 1.1.0 catalog expansion;

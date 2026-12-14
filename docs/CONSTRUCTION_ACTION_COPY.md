@@ -1,6 +1,10 @@
 # Construction action-copy investigation
 
-Project Version: 1.1.0-dev.20
+Project Version: 1.1.0-dev.21
+
+The December duplicate-sprite/new-world report is separate and is analyzed in
+SPRITE_REGISTRATION_COMPATIBILITY.md. The dev.21 registration correction does
+not establish the cause or resolution of the earlier tryBuild exception.
 
 ## Report and evidence limits
 

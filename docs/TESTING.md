@@ -1,9 +1,43 @@
 # Current validation
 
-Project Version: 1.1.0-dev.20
+Project Version: 1.1.0-dev.21
 
 
-## dev.20 runtime-report follow-up and icon binding
+## dev.21 construction-only sprite registration
+
+[TESTED Windows offline Python/Lupa, 2026-12-13] Ten new methods reproduce the
+four reported collisions before the hook and remove them afterward in both
+registration orders. They preserve all 47 recipes/faces and their explicit style
+icons, run fresh SP/client/server metadata cases, check idempotence, and retain
+invalid/missing-sprite and unrelated-conflict errors. Full native loading is not
+executed. See SPRITE_REGISTRATION_COMPATIBILITY.md for source/authority details.
+
+The independent source/Lua selection passes 46 methods. Current commands:
+```
+python -m unittest discover -s tests -p test_sprite_registration.py -v
+python -m unittest test_sprite_registration test_family_selectors test_variant_selection test_workshop_preparation test_no_testkit test_fences.LuaAuthorityTests test_fences.PostAuthorityTests test_construction_menu_visibility -v
+python scripts/generate_expanded_catalog.py
+python scripts/check_versions.py --root .
+python scripts/prepare_workshop.py
+```
+The selected command needs the existing tests/scripts/Lupa dependency paths.
+Preflight contains 101 runtime files including the metadata hook, no diagnostics.
+
+The full command `python scripts/test_current.py --available` does NOT PASS in
+the current environment: 93 methods run; 67 pass, 25 raise missing client-file
+errors, and the item-availability method has 25 failed subcases because its item
+source directory is absent. Five original-installed-baseline methods remain
+separately unavailable. No assertions were disabled. The former client install
+lacks its manifest/JAR and relevant Lua/item/tile files. These gates remain
+BLOCKED pending restoration of the verified evidence environment. The historical
+recipe-audit snapshot was not regenerated or substituted with server data.
+
+Current static native inspection: dedicated App 380870 build 26486687. Full
+version UNKNOWN; no server/game was launched. G6 SP NOT TESTED; G7 dedicated
+BLOCKED / NOT TESTED; stable G8 BLOCKED. Existing save and UI Only/full Neat
+combinations need native validation. No package, deployment or Workshop upload.
+
+## Historical dev.20 runtime-report follow-up and icon binding
 
 The new report is treated as dev.19 at the user's direction. Its native build
 exception is not reproduced or resolved. The stack lacks its exception message;

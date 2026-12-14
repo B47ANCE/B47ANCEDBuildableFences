@@ -1,6 +1,10 @@
 # Workshop candidate description
 
-Project Version: 1.1.0-dev.20
+Project Version: 1.1.0-dev.21
+
+The dev.21 candidate documents construction-only sprite registration and the
+reported Neat UI Only workaround. This iteration does not upload or claim full
+mixed-mod/save compatibility. All original testing warnings remain.
 
 Canonical BBCode: WORKSHOP_DESCRIPTION.txt. Candidate describes the six original fence-family
 selectors and iron gate, plus 25 missing fence/gate entries in 12 additional

@@ -129,6 +129,14 @@
     {
       "path": "docs/CONSTRUCTION_ACTION_COPY.md",
       "pattern": "^Project Version: (?P<version>\\S+)$"
+    },
+    {
+      "path": "prototypes/cohesive/42/media/lua/shared/B47_ConstructionSpriteOwnership.lua",
+      "pattern": "^-- B47ANCE'd Buildable Fences v(?P<version>\\S+)$"
+    },
+    {
+      "path": "docs/SPRITE_REGISTRATION_COMPATIBILITY.md",
+      "pattern": "^Project Version: (?P<version>\\S+)$"
     }
   ],
   "changelog": {
@@ -138,7 +146,7 @@
   "packaging": {
     "artifacts": [
       {
-        "glob": "dist/icon-binding-development-current/*.zip",
+        "glob": "dist/sprite-ownership-development-current/*.zip",
         "pattern": "B47ANCEDBuildableFences-(?P<version>[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?)\\.zip",
         "zip_members": [
           {
@@ -265,6 +273,10 @@
     {
       "reference": "dist/action-copy-development-current/*.zip; dist/workshop-candidates/1.1.0-dev.19",
       "reason": "Published dev.19 packages and upload provenance remain unchanged. Current icon-binding source iteration creates no package or upload."
+    },
+    {
+      "reference": "dist/icon-binding-development-current/*.zip; dist/workshop-candidates/1.1.0-dev.20",
+      "reason": "Published dev.20 icon-binding package and provenance are immutable historical outputs; no current package generated for the registration fix."
     }
   ]
 }
