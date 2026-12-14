@@ -1,6 +1,6 @@
 # Version inventory and provenance
 
-Project Version: 1.1.0-dev.20
+Project Version: 1.1.0-dev.21
 
 Dev.20 is a compatible PATCH UI binding correction: generated expansion styles
 use the shipped icon path. No recipe, gameplay Lua, artwork, schema or protocol
@@ -13,6 +13,13 @@ recipe, cost, schema, protocol or server-authority change. Existing dev.18 ZIPs
 and upload provenance remain historical in their original directories. Future
 authorized packaging uses dist/action-copy-development-current; none is created
 by this debugging iteration.
+
+Dev.21 is a compatible PATCH startup/metadata correction within the existing
+1.1.0 prerelease series. It removes unintended automatic map-tile ownership for
+our paid construction definitions. It retains entity IDs, faces, recipe costs,
+callbacks, save schemas and protocols. No custom Java or foreign dependency.
+Previously published dev.20 package/provenance stays unchanged in its original
+output directory. Future authorized artifacts use dist/sprite-ownership-development-current.
 
 Canonical VERSION migrated from downloaded mod.info 1.0.37 at the user's
 direction. MINOR classification: four compatible menu/entities added, no ID,

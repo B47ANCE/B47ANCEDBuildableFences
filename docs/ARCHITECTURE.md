@@ -1,6 +1,13 @@
 # Architecture
 
-Project Version: 1.1.0-dev.20
+Project Version: 1.1.0-dev.21
+
+Dev.21 adds shared OnInitWorld metadata initialization before native sprite
+registration. It withdraws only our automatic map-tile claims, preserving real
+faces, ObjectInfos, recipes, script identities and explicit native construction.
+No foreign script, global duplicate check, world object or save is patched.
+See SPRITE_REGISTRATION_COMPATIBILITY.md for timing, icon/accessor limits and
+runtime gates. This is internal registration structure, not gameplay tuning.
 
 See FAMILY_SELECTORS.md for the current grouped-family design, native authority,
 recipe preservation, configuration decision and runtime gates. The overlay is

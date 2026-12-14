@@ -1,6 +1,6 @@
 # Fence family selectors
 
-Project Version: 1.1.0-dev.20
+Project Version: 1.1.0-dev.21
 
 Compatible MINOR-scope expansion within the current 1.1.0 prerelease series.
 The six original fence-family entries are straight-top wood,
@@ -22,6 +22,13 @@ the family. It never injects a recipe outside the native list. Native entity
 lookup and all independent recipes remain intact. See CONSTRUCTION_MENU_AUDIT.md
 for the complete inventory and partial-list regressions.
 The native requirement widgets and placement tooltip follow the selected recipe.
+
+Dev.21 makes the definitions construction-only during shared OnInitWorld. It
+clears only their map-tile ownership index, retaining every real face and recipe.
+This prevents our side of duplicate sprite registration without disabling parts
+or changing native lookup/payment. All 47 explicit style icons remain; the
+optional ObjectInfo first-claim texture becomes null. Actual mixed UI/native
+rendering remains a runtime gate. See SPRITE_REGISTRATION_COMPATIBILITY.md.
 
 Dev.19 keeps panel associations and placement tooltips in client-local weak-key
 maps rather than fields on a placement cursor. Vanilla tryBuild recursively

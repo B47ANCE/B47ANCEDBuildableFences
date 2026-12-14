@@ -14,7 +14,7 @@ from prepare_workshop import MOD, runtime_files, verify_zip
 class WorkshopPreparation(unittest.TestCase):
     def test_actual_payload_has_no_test_exports_or_diagnostics(self):
         files = runtime_files()
-        self.assertEqual(len(files), 100)
+        self.assertEqual(len(files), 101)
         with Image.open(ROOT/'assets/artwork/fence-icon.png') as source, Image.open(files['media/ui/B47ANCEDBuildableFences_icon.png']) as icon:
             self.assertEqual(icon.mode, 'RGBA')
             self.assertEqual(icon.size, (64,64))

@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.0-dev.21]
+
+Compatible PATCH startup correction: B47 construction entities withdraw their
+automatic map-tile ownership claims before native SpriteConfig registration.
+Preserve all 47 registered recipes, real placement faces, per-part costs,
+entity identities and server construction callbacks. This addresses duplicate
+vanilla sprite ownership with other building catalogs without changing their
+files or suppressing native registration errors. Original UI style icons remain
+available; native ObjectInfo's optional first-claim icon becomes empty.
+The December new-world collision report is separate from the earlier tryBuild
+report. SP/dedicated and existing-save validation remain NOT TESTED; stable G8
+BLOCKED. No package, deployment, game/server launch or Workshop upload.
+
 ## [1.1.0-dev.20]
 
 Compatible PATCH UI binding correction: generated expansion styles reference

@@ -2,9 +2,9 @@
   "schema": 1,
   "id": "fences",
   "name": "B47ANCE'd Fences & Gates",
-  "version": "1.1.0-dev.20",
+  "version": "1.1.0-dev.21",
   "reviewed": true,
-  "source_digest": "82acb6de3e044fd3606c77d6ee2e1a49dce77967e4b38c2e5073771d185df082",
+  "source_digest": "050f042a199b07c0e57bb3abdb9908e2ce6fe16d96bd6ff73759b9c2479fd5b6",
   "features": [
     {
       "status": "Source",
@@ -33,9 +33,13 @@
     {
       "status": "Source",
       "text": "All 25 expansion XUI styles reference the case-exact shipped wooden-fence PNG; artwork bytes are unchanged."
+    },
+    {
+      "status": "Source",
+      "text": "Shared construction-only registration withdraws B47 automatic map-tile claims before native parsing. All 47 recipe identities, costs and real faces remain; offline overlap tests cover the four reported collisions in both orders."
     }
   ],
-  "limits": "Lua-only runtime. Latest reported build failure is treated as dev.19 by user instruction and remains unresolved. Offline native-controller-chain regressions do not prove Kahlua, payment, collision, save safety or dedicated behavior. Five original-baseline checks remain unavailable.",
+  "limits": "Lua-only runtime. Neat Building startup collision correction is source/offline verified only; full mixed UI, existing saves and dedicated behavior NOT TESTED. Earlier tryBuild report remains unresolved. Current complete suite is blocked by an incomplete former client install; 46 independent source/Lua methods pass. Historical baseline checks remain unavailable.",
   "evidence": [
     "README.md",
     "docs/VANILLA_CATALOG.md",
@@ -43,7 +47,8 @@
     "docs/BRANDING.md",
     "docs/FAMILY_SELECTORS.md",
     "docs/CONSTRUCTION_MENU_AUDIT.md",
-    "docs/CONSTRUCTION_ACTION_COPY.md"
+    "docs/CONSTRUCTION_ACTION_COPY.md",
+    "docs/SPRITE_REGISTRATION_COMPATIBILITY.md"
   ],
   "relations": []
 }
